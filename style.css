@@ -1,1 +1,24 @@
-/* Add styles here */
+body{
+    background: oklch(70.9% 0.01 56.259);
+    color: oklch(98.2% 0.018 155.826);
+    padding-block: 25px;
+    font-family:  "Oswald", sans-serif;
+}
+
+div {
+    background:oklch(27.4% 0.006 286.033) ;
+    width: 800px;
+    padding: 20px;
+    margin-inline: auto;
+    border-radius: 15px;
+}
+
+img {
+width: 100%;
+
+}
+
+h1, p{
+
+    text-align: center;
+}
